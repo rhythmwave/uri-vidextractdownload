@@ -1,0 +1,64 @@
+[
+  {
+    "group": 1,
+    "height": 1080,
+    "width": 1920,
+    "defaultQuality": false,
+    "format": "hls",
+    "videoUrl": "https://iv-h.phncdn.com/x8B6B8wt_TNqRV-ZRj7UDt1eaZE=,1776445466/hls/videos/202504/14/467250655/1080P_4000K_467250655.mp4/master.m3u8?",
+    "quality": "1080",
+    "segmentFormats": {
+      "audio": "ts_aac",
+      "video": "mpeg2_ts"
+    }
+  },
+  {
+    "group": 1,
+    "height": 240,
+    "width": 426,
+    "defaultQuality": false,
+    "format": "hls",
+    "videoUrl": "https://iv-h.phncdn.com/PuXcjc0lZcTUKyh-22smQvtPJn8=,1776445466/hls/videos/202504/14/467250655/240P_1000K_467250655.mp4/master.m3u8?",
+    "quality": "240",
+    "segmentFormats": {
+      "audio": "ts_aac",
+      "video": "mpeg2_ts"
+    }
+  },
+  {
+    "group": 1,
+    "height": 480,
+    "width": 854,
+    "defaultQuality": false,
+    "format": "hls",
+    "videoUrl": "https://iv-h.phncdn.com/07h8yHnLi5Ef_lo9cK6kY5QmF5Q=,1776445466/hls/videos/202504/14/467250655/480P_2000K_467250655.mp4/master.m3u8?",
+    "quality": "480",
+    "segmentFormats": {
+      "audio": "ts_aac",
+      "video": "mpeg2_ts"
+    }
+  },
+  {
+    "group": 1,
+    "height": 720,
+    "width": 1280,
+    "defaultQuality": true,
+    "format": "hls",
+    "videoUrl": "https://iv-h.phncdn.com/eUAGNtWbq0m4VMfls4FaIRLiRg4=,1776445466/hls/videos/202504/14/467250655/720P_4000K_467250655.mp4/master.m3u8?",
+    "quality": "720",
+    "segmentFormats": {
+      "audio": "ts_aac",
+      "video": "mpeg2_ts"
+    }
+  },
+  {
+    "group": 1,
+    "height": 2160,
+    "width": 3840,
+    "defaultQuality": false,
+    "format": "mp4",
+    "videoUrl": "https://www.pornhub.com/video/get_media?s=eyJrIjoiNGRhYTkyZWZlZjc3Y2Q2YWNmMWYyMWJhZDE2YTgyY2MwZjBmMWY2NTA4ZTZhNzY5MGUyNjUxZjMwOWZmMDM1NSIsInQiOjE3NzY0NDE4NjZ9&v=67fd0fab35534&e=0&t=p",
+    "quality": [],
+    "remote": true
+  }
+]

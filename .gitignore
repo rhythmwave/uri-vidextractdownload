@@ -1,0 +1,5 @@
+jsonscrape
+*.mp4
+.segs_*/
+.chunks_*/
+!jsonscrape
