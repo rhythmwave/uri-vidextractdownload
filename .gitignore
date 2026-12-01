@@ -3,3 +3,5 @@ jsonscrape
 .segs_*/
 .chunks_*/
 !jsonscrape
+jsonscrape.exe
+jsonscrape_debug.html
